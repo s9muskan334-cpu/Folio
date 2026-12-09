@@ -1,0 +1,8 @@
+{
+  "name": "Folio & Hearth",
+  "description": "An offline-first, gamified book reading tracker and quiet reflection studio designed for tablets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

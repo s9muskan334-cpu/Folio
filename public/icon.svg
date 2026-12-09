@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#0B0D1A" />
+  <path
+    d="M112 164c0-18 14-32 32-32h72c22 0 40 14 40 32v188c0-16-18-28-40-28h-72c-18 0-32-14-32-32V164Z"
+    fill="#FF5A79"
+  />
+  <path
+    d="M400 164c0-18-14-32-32-32h-72c-22 0-40 14-40 32v188c0-16 18-28 40-28h72c18 0 32-14 32-32V164Z"
+    fill="#8B5CF6"
+  />
+  <path
+    d="M92 184v166c0 16 12 28 28 28h104c14 0 24 10 32 18 8-8 18-18 32-18h104c16 0 28-12 28-28V184"
+    stroke="#38BDF8"
+    stroke-width="18"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M294 148v116l22-18 22 18V148h-44Z" fill="#38BDF8" />
+</svg>
