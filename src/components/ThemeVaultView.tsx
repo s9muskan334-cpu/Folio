@@ -97,9 +97,6 @@ export const ThemeVaultView: React.FC<ThemeVaultViewProps> = ({
           <h1 className="mt-1 text-2xl font-extrabold tracking-tight text-[var(--text-primary)] sm:text-3xl">
             Quote Vault
           </h1>
-          <p className="mt-1 text-sm text-[var(--text-secondary)]">
-            Tap any box to open a clean wall of every quote saved in that category across all your books.
-          </p>
         </div>
 
         {!creatingBox && (

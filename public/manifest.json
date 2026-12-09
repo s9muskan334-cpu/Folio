@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Folio & Hearth",
   "short_name": "FolioHearth",
-  "description": "An offline-first, gamified 3D bookshelf, neon reading momentum tracker, background MP3 studio, and quotation vault designed for tablets.",
+  "description": "An offline-first, gamified bookshelf, neon reading momentum tracker, background MP3 studio, and quotation vault designed for tablets.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

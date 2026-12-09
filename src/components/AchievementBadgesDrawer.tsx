@@ -223,7 +223,7 @@ const InteractiveBadgeCard: React.FC<InteractiveBadgeCardProps> = ({ badge, inde
             <span className="font-mono font-semibold text-[var(--accent-primary)]">
               {badge.progressLabel}
             </span>
-            <span className="text-[var(--text-muted)]">Tap to flip 3D</span>
+            <span className="text-[var(--text-muted)]">Tap to flip</span>
           </div>
         </div>
 
@@ -323,7 +323,7 @@ export const AchievementBadgesDrawer: React.FC<AchievementBadgesDrawerProps> = (
                   Milestone Badges
                 </h2>
                 <p className="mt-1 text-xs text-[var(--text-secondary)]">
-                  Tap any unlocked badge to inspect it in 3D. Locked milestones stay dimmed until earned.
+                  Tap any unlocked badge to inspect it. Locked milestones stay dimmed until earned.
                 </p>
               </div>
 

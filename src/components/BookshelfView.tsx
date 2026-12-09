@@ -76,8 +76,6 @@ export const BookshelfView: React.FC<BookshelfViewProps> = ({
               </span>
               <span aria-hidden="true">·</span>
               <span className="font-semibold text-[var(--text-primary)]">{currentRank.name}</span>
-              <span aria-hidden="true">·</span>
-              <span className="text-[var(--text-muted)]">Resets every midnight</span>
             </div>
 
             <div className="flex flex-wrap items-baseline justify-between gap-2">

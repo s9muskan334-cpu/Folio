@@ -153,16 +153,13 @@ export const RealBookshelf3D: React.FC<RealBookshelf3DProps> = ({
   };
 
   return (
-    <section aria-label="Interactive 3D real bookshelf" className="space-y-4">
+    <section aria-label="Bookshelf" className="space-y-4">
       {/* Shelf Header & Filter Tabs */}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h2 className="text-xl font-extrabold tracking-tight text-[var(--text-primary)] sm:text-2xl">
-            3D Bookshelf
+            Bookshelf
           </h2>
-          <p className="mt-0.5 text-xs text-[var(--text-muted)]">
-            Tap any book spine to pull it forward, rotate its holographic cover, and open it from its 3D hinge.
-          </p>
         </div>
 
         <div
@@ -205,7 +202,7 @@ export const RealBookshelf3D: React.FC<RealBookshelf3DProps> = ({
         <div className="studio-card rounded-2xl px-6 py-12 text-center">
           <p className="text-xl font-bold text-[var(--text-primary)]">
             {books.length === 0
-              ? 'Your 3D bookshelf is ready for its first volume.'
+              ? 'Your bookshelf is ready for its first volume.'
               : 'No books on this shelf filter yet.'}
           </p>
           <p className="mx-auto mt-2 max-w-md text-sm text-[var(--text-secondary)]">

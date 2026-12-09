@@ -275,7 +275,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
           Library Management
         </h2>
         <p className="mt-1 text-sm text-[var(--text-secondary)]">
-          Clear all local library records to start fresh, or load the starter collection to explore the 3D bookshelf and curve.
+          Clear all local library records to start fresh, or load the starter collection to explore the bookshelf and curve.
         </p>
 
         <div className="mt-4 flex flex-wrap items-center gap-3">

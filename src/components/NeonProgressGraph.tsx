@@ -209,13 +209,10 @@ export const NeonProgressGraph: React.FC<NeonProgressGraphProps> = ({
     >
       {/* Header & Controls */}
       <div className="flex flex-col gap-3.5 lg:flex-row lg:items-center lg:justify-between">
-        <div>
-          <div className="flex items-center gap-2 text-xs font-semibold text-[var(--accent-cyan)]">
-            <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>Reading Momentum Curve</span>
-          </div>
-          <h2 className="mt-1 text-lg font-extrabold tracking-tight text-[var(--text-primary)] sm:text-xl">
-            Pages Per Day &amp; Live Pace
+        <div className="flex items-center gap-2">
+          <Sparkles className="h-4 w-4 text-[var(--accent-cyan)]" aria-hidden="true" />
+          <h2 className="text-lg font-extrabold tracking-tight text-[var(--text-primary)] sm:text-xl">
+            Reading Momentum Curve
           </h2>
         </div>
 

@@ -78,12 +78,6 @@ export const MemoryRecallCard: React.FC<MemoryRecallCardProps> = ({
               <div className="flex items-center gap-2 text-xs font-semibold">
                 <Brain className="h-4 w-4 text-[var(--accent-cyan)]" aria-hidden="true" />
                 <span className="text-[var(--accent-cyan)]">Spaced Repetition Recall</span>
-                <span className="text-[var(--text-muted)]" aria-hidden="true">
-                  ·
-                </span>
-                <span className="font-normal text-[var(--text-secondary)]">
-                  Forgetting-curve queue
-                </span>
               </div>
 
               <span className="font-mono text-xs font-semibold tabular-nums text-[var(--accent-primary)]">
